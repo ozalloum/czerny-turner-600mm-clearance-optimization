@@ -12,9 +12,9 @@ The manuscript is labeled **Accepted Manuscript, In Press**, for *An-Najah Unive
 
 ## Computational package
 
-[Download the computational archive (rc5, ZIP, 32.3 MiB)](computational/ANUJR_A632_Computational_Archive_rc5.zip).
+[Download the computational archive (rc5, licensing revision 6 December 2026, ZIP, 32.3 MiB)](computational/ANUJR_A632_Computational_Archive_rc5_CC-BY-NC-4.0.zip).
 
-The archive is preserved exactly as supplied. It contains the recovered reference model, historical source and provenance, and revision computations covering optimization, optical-path clearance, component errors, and Austin-derived comparisons.
+The rc5 source code, numerical results, figures, and historical source files are unchanged. This distribution updates licensing notices, citation metadata, documentation, and checksums; its `docs/LICENSE_HISTORY.md` records the changes and earlier permissions. It contains the recovered reference model, historical source and provenance, and revision computations covering optimization, optical-path clearance, component errors, and Austin-derived comparisons.
 
 Extract the ZIP and start with `czerny-turner-spectrometer/README.md`, which documents the Python 3.12 environment and checks of the stored results. Full calculation and reproduction instructions are in `czerny-turner-spectrometer/docs/REPRODUCE.txt`; the run inventory is in `czerny-turner-spectrometer/docs/RUN_MANIFEST.json`.
 
@@ -30,14 +30,10 @@ sha256sum -c SHA256SUMS
 
 Please cite the manuscript using its title and author above. Update the citation with the final journal details and DOI when available.
 
-The article's Open Access statement specifies [Creative Commons Attribution–NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). The research materials use the following licenses, subject to any applicable third-party notices:
+The article's Open Access statement specifies **[Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/)**. The author's original materials in the current distribution, including Supplement 1, repository documentation, computational code, figures, and derived numerical datasets and tables, are offered under the same license unless otherwise indicated.
 
-| Material | License |
-|---|---|
-| Author-owned content in [Supplement 1](supplement/ANUJR_A632_Supplement_1.pdf) | CC BY-NC 4.0 |
-| Computational code in the ZIP archive | MIT, as specified by the archive's existing license files |
-| Derived numerical datasets and machine-readable tables in the ZIP archive | CC BY 4.0, unless otherwise stated in the archive |
+CC BY-NC 4.0 permits noncommercial reuse subject to its terms, including attribution, a license link, and an indication of changes. **Earlier MIT and CC BY 4.0 permissions remain valid for the material they cover.** The archive's `historical_source/` directory and third-party materials retain their existing notices. This revision cannot make previously licensed material exclusively noncommercial.
 
-CC BY-NC 4.0 permits noncommercial reuse with attribution, a license link, and an indication of changes. The MIT and CC BY 4.0 licenses permit commercial reuse subject to their respective terms. See [LICENSE.md](LICENSE.md) for the exact scope, license links, and third-party exceptions.
+See [LICENSE.md](LICENSE.md) for scope, exceptions, earlier grants, and the [full CC BY-NC 4.0 text](LICENSES/CC-BY-NC-4.0.txt).
 
 Correspondence: [ozalloum@ppu.edu](mailto:ozalloum@ppu.edu).
