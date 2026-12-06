@@ -30,6 +30,14 @@ sha256sum -c SHA256SUMS
 
 Please cite the manuscript using its title and author above. Update the citation with the final journal details and DOI when available.
 
-The manuscript states that the article is licensed under [Creative Commons Attribution–NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). Consult the notices within individual files for their applicable terms; no additional software license is assigned by this repository.
+The article's Open Access statement specifies [Creative Commons Attribution–NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). The research materials use the following licenses, subject to any applicable third-party notices:
+
+| Material | License |
+|---|---|
+| Author-owned content in [Supplement 1](supplement/ANUJR_A632_Supplement_1.pdf) | CC BY-NC 4.0 |
+| Computational code in the ZIP archive | MIT, as specified by the archive's existing license files |
+| Derived numerical datasets and machine-readable tables in the ZIP archive | CC BY 4.0, unless otherwise stated in the archive |
+
+CC BY-NC 4.0 permits noncommercial reuse with attribution, a license link, and an indication of changes. The MIT and CC BY 4.0 licenses permit commercial reuse subject to their respective terms. See [LICENSE.md](LICENSE.md) for the exact scope, license links, and third-party exceptions.
 
 Correspondence: [ozalloum@ppu.edu](mailto:ozalloum@ppu.edu).
