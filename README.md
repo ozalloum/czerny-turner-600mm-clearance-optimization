@@ -1,0 +1,31 @@
+# Clearance-aware optimization of a 600-mm Czerny–Turner spectrometer
+
+Research materials for **“Clearance-aware optimization and literature-informed benchmarking of a 600-mm spherical-mirror Czerny–Turner spectrometer”** by **Othman H. Y. Zalloum** ([ORCID: 0000-0001-7282-1332](https://orcid.org/0000-0001-7282-1332)), Applied Mathematics and Physics Department, College of Applied Sciences, Palestine Polytechnic University, Hebron, Palestine.
+
+The study examines the tradeoff between geometric image quality and optical-path clearance in a two-spherical-mirror Czerny–Turner spectrometer over 1500–1600 nm. It includes repeated optimization, active-surface clearance screening, literature-informed comparisons, and component-error studies. The designs are numerical models; the resolution estimates are engineering proxies, not measured instrumental resolving powers.
+
+## Supplement 1
+
+- [Supplement 1 (PDF)](supplement/ANUJR_A632_Supplement_1.pdf): geometry, validation, comparative optimization, and component-error definitions.
+
+The manuscript is labeled **Accepted Manuscript, In Press**, for *An-Najah University Journal for Research – Natural Sciences*, manuscript identifier **ANUJR A-632**. The supplied supplement is preserved without edits.
+
+## Computational package
+
+The accompanying package is `ANUJR_A632_Computational_Archive_rc5.zip`. It is not yet included in this repository; its upload is pending.
+
+## File integrity
+
+[SHA256SUMS](SHA256SUMS) records the SHA-256 checksums of the uploaded research files. From the repository root, verify them with:
+
+```sh
+sha256sum -c SHA256SUMS
+```
+
+## Citation and rights
+
+Please cite the manuscript using its title and author above. Update the citation with the final journal details and DOI when available.
+
+The manuscript states that the article is licensed under [Creative Commons Attribution–NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). Consult the notices within individual files for their applicable terms; no additional software license is assigned by this repository.
+
+Correspondence: [ozalloum@ppu.edu](mailto:ozalloum@ppu.edu).
