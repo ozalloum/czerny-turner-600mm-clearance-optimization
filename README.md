@@ -12,7 +12,11 @@ The manuscript is labeled **Accepted Manuscript, In Press**, for *An-Najah Unive
 
 ## Computational package
 
-The accompanying package is `ANUJR_A632_Computational_Archive_rc5.zip`. It is not yet included in this repository; its upload is pending.
+[Download the computational archive (rc5, ZIP, 32.3 MiB)](computational/ANUJR_A632_Computational_Archive_rc5.zip).
+
+The archive is preserved exactly as supplied. It contains the recovered reference model, historical source and provenance, and revision computations covering optimization, optical-path clearance, component errors, and Austin-derived comparisons.
+
+Extract the ZIP and start with `czerny-turner-spectrometer/README.md`, which documents the Python 3.12 environment and checks of the stored results. Full calculation and reproduction instructions are in `czerny-turner-spectrometer/docs/REPRODUCE.txt`; the run inventory is in `czerny-turner-spectrometer/docs/RUN_MANIFEST.json`.
 
 ## File integrity
 
