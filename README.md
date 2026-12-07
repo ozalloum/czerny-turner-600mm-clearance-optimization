@@ -10,8 +10,6 @@ The study examines the tradeoff between geometric image quality and optical-path
 
 The manuscript is labeled **Accepted Manuscript, In Press**, for *An-Najah University Journal for Research – Natural Sciences*, manuscript identifier **ANUJR A-632**.
 
-Supplement 1 was corrected on 6 December 2026 in Section S4: the fixed-arm comparison used eight **828-call starts**, consistent with the computational records. The separate variable-arm comparison used **1,000 calls per start**. All other supplement text is unchanged.
-
 ## Computational package
 
 [Download the computational archive (rc5, licensing revision 6 December 2026, ZIP, 32.3 MiB)](computational/ANUJR_A632_Computational_Archive_rc5_CC-BY-NC-4.0.zip).
