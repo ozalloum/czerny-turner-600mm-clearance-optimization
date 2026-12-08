@@ -8,7 +8,7 @@ The study examines the tradeoff between geometric image quality and optical-path
 
 - [Supplement 1 (PDF)](supplement/ANUJR_A632_Supplement_1.pdf): geometry, validation, comparative optimization, and component-error definitions.
 
-The manuscript is labeled **Accepted Manuscript, In Press**, for *An-Najah University Journal for Research – Natural Sciences*, manuscript identifier **ANUJR A-632**.
+The article was **published online on 7 December 2026** in *An-Najah University Journal for Research – A (Natural Sciences)* (Online First), DOI: [10.35552/anujr.a.a2962](https://doi.org/10.35552/anujr.a.a2962). The journal originally accepted manuscript **ANUJR A-632** on 27 November 2026.
 
 ## Computational package
 
@@ -28,7 +28,7 @@ sha256sum -c SHA256SUMS
 
 ## Citation and rights
 
-Please cite the manuscript using its title and author above. Update the citation with the final journal details and DOI when available.
+**Published article:** Zalloum, O. H. Y. (2026). Clearance-aware optimization and literature-informed benchmarking of a 600-mm spherical-mirror Czerny–Turner spectrometer. *An-Najah University Journal for Research - A (Natural Sciences).* Advance online publication. https://doi.org/10.35552/anujr.a.a2962. Volume, issue, and page numbers have not yet been assigned.
 
 The article's Open Access statement specifies **[Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/)**. The author's original materials in the current distribution, including Supplement 1, repository documentation, computational code, figures, and derived numerical datasets and tables, are offered under the same license unless otherwise indicated.
 
